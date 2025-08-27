@@ -1,0 +1,21 @@
+{
+    "total": "100",
+    "currency": "MXN",
+    "card": { 
+        "number": "XXXXXXXXXXXXX", 
+        "expirationMonth":12, 
+        "expirationYear": "2031"
+    },
+    "bill": {
+            "firstName": "John",
+            "lastName": "Doe",
+            "address1": "1 Market St",
+            "locality": "san francisco",
+            "administrativeArea": "CA",
+            "postalCode": "94105",
+            "country": "MX",
+            "email": "example@example.com",
+            "phoneNumber": "4158880000"
+    },
+    "reason": "Testing"
+}

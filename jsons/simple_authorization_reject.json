@@ -1,0 +1,20 @@
+{
+    "total": "100",
+    "currency": "MXN",
+    "card": { 
+        "number": "XXXXXXXXXXXXX",
+        "expirationMonth":12, 
+        "expirationYear": "2031"
+    },
+    "bill": {
+        "firstName": "JSON",
+        "lastName": "RTS",
+        "address1": "201 S. Division St._1",
+        "locality": "Foster City",
+        "administrativeArea": "CA",
+        "postalCode": "94404",
+        "country": "MX",
+        "email": "reject@cybersource.com",
+        "phoneNumber": "6504327113"
+    }
+}
