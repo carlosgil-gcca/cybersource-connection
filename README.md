@@ -8,7 +8,7 @@ The solution demonstrates how to perform the main payment flows using Python.
 - **Cybersource Sandbox** credentials (`merchant_id`, `key_id`, `secret_key`)
 
 ## ⚙️ Enviroment variables
-Replace the required values in the .env file at the project root with your account details:
+Add the required values in the .env file at the project root with your account details:
 - MERCHANT_ID: your merchant ID in Cybersource.
 - KEY_ID: the identifier of the HMAC key.
 - SECRET_KEY_B64: the secret key in Base64, exactly as provided by Cybersource.
